@@ -1,0 +1,57 @@
+﻿Kasiye Taye - Professional CV
+
+Contact Information:
+-------------------
+Email: kasiye620@gmail.com
+Phone: +251 945393580
+Location: Addis Ababa, Ethiopia
+Website: kasutechtips.com
+
+Professional Summary:
+-------------------
+Experienced ICT professional with expertise in Software Development, Network Security, 
+System Administration, Graphics Design, and CCTV Installation. Over 5 years of experience 
+delivering technology solutions for organizations and businesses.
+
+Work Experience:
+---------------
+• System Administrator - Alemayehu Ketema General Contractor (Nov 2025 - Present)
+• IT Support Specialist - TNT Construction And Trading (Jan 2024 - Present)
+• Website Administrator - Alemayehu Ketema General Contractor (Feb 2022 - Feb 2024)
+• Content Manager - Alemayehu Ketema General Contractor (Mar 2020 - Feb 2022)
+
+Education:
+---------
+BSc in Computer Science - Assosa University (2014-2017)
+
+Certifications:
+-------------
+• ISO 9001:2015 - Quality Management System
+• ISO 14001:2015 - Environmental Management System
+• ISO 45001:2018 - Occupational Health and Safety
+• ISO/IEC 27001:2013 - Information Security Management
+• Oracle Database 12C Administrator
+• Graphics Design (Adobe Photoshop, Illustrator, InDesign)
+• MVC With ASP.NET
+
+Skills:
+-------
+• Software Development (Laravel, PHP, ASP.NET, Python)
+• Database Management (MySQL, Oracle, SQL Server)
+• Networking & Security
+• System Administration & Audit
+• Graphics Design
+• CCTV Installation
+
+Languages:
+---------
+• Amharic (Native)
+• English (Professional)
+• Afan Oromo
+
+Interests:
+---------
+• Hackathons
+• Cybersecurity Awareness
+• Mobile App Development
+• Game Development
